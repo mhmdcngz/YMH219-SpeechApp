@@ -485,3 +485,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Vosk konuşma modeli (README'deki adımla indirilir)
+Models/
